@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "把翻盖手机、游戏手柄和磁带装进蓝色模型拼板。四枚奶油色数字也像待拆的零件，随时间换上新组合。\n\n上排显示小时，下排显示分钟。亮屏时，耳机星摇摆眨眼，亮光扫过闪电，磁带卷轴跟着节拍转动，约每 2.4 秒循环一次。息屏仅显示时间。",
+    "icon" : "media/icon.png",
+    "id" : "979870023873",
+    "name" : "频率拼板",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
